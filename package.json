@@ -1,0 +1,12 @@
+{
+  "name": "gemini-alt-text",
+  "version": "1.0.0",
+  "description": "Middleware to generate alt text from images using Gemini API",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18"
+  }
+}
