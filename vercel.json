@@ -1,7 +1,0 @@
-{
-  "functions": {
-    "api/generate-alt.js": {
-      "maxDuration": 30
-    }
-  }
-}
